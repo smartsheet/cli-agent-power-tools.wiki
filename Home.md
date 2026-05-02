@@ -17,6 +17,7 @@ Six Power Tools across two packs.
 - `status-comms-writer` (DRAFT) — turns any Power Tool's output into a Slack update, status email, or escalation
 
 ## Install in 60 seconds
+For other MCP clients (Cursor, VS Code, ChatGPT, etc.) or detailed setup options, see the [official Smartsheet MCP install guide](https://developers.smartsheet.com/ai-mcp/smartsheet/install-the-smartsheet-mcp-server).
 
 ​```bash
 # Option 1: Claude Code in your terminal
